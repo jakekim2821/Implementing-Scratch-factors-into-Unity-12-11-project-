@@ -1,0 +1,3 @@
+In this Section, I am implementing the block, "x-axle and y-axle". For this, I had totally no idea or hints to function this, so I just researched it:
+x-axle:transform.position.x
+y-axle:transform.position.y
