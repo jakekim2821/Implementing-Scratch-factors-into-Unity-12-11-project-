@@ -1,2 +1,5 @@
 In this Section, I am implementing the block, "position of the mouse-pointer".
 According to the research position of the mouse-pointer is:
+
+Vector3 mouse = Camera.main.ScreenToWorldPoint(UnityEngine.InputSystem.Mouse.current.position.ReadValue());
+mouse.z = 0;
