@@ -1,0 +1,15 @@
+In this Section, I am implementing the block, "go to random position".
+I thought that using "Random" will fit this need, so I thought that using this following script would be great:
+
+Random.Range(n,n);
+
+then, I realized that I needed to know the total range of the stage in the game screen of Unity. So I did my programming, and found that Unity has the range of:
+
+x:-8.9f~8.9f & y":-5~5
+
+so, the code that makes my sprite go to random position would be:
+
+float x=Random.Range(-8.9f,8.9f);
+float y=Random.Range(-5,5);
+
+transform.position= new Vector3(x,y,0);
