@@ -3,7 +3,7 @@ I thought that using "Random" will fit this need, so I thought that using this f
 
 Random.Range(n,n);
 
-then, I realized that I needed to know the total range of the stage in the game screen of Unity. So I did my programming, and found that Unity has the range of:
+then, I realized that I needed to know the total range of the stage in the game screen of Unity. So I did my programming, and found that Unity(16:9 Aspect) has the range of:
 
 x:-8.9f~8.9f & y":-5~5
 
