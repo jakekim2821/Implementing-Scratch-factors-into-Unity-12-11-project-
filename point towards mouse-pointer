@@ -1,2 +1,22 @@
 In this Section, I am implementing the block, "point towards mouse-pointer". 
 to make my sprite face mouse-pointer, I need to calculate the vector between my sprite and the mousepointer.
+1. define new vector3(angle) which indicates subtraction between mouse-pointer and the transform.position of my sprite.
+2. do transform.position+=angle*(stepvariation, ex 5);
+
+following that 2 steps, the code is:
+
+using UnityEngine;
+using UnityEngine.InputSystem;
+public class test : MonoBehaviour
+{ 
+    void Update()
+    {
+        Vector3 mouse = Camera.main.ScreenToWorldPoint(Mouse.current.position.ReadValue());
+        mouse.z = 0;
+
+        Vector3 angle = mouse - transform.position;
+        transform.right = angle;
+    }
+  
+}
+
