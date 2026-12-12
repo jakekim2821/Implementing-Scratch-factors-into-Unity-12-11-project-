@@ -1,0 +1,6 @@
+In this Section, I am implementing the block, "Turn ~ degrees". Since I found out that the current vector of the sprite is:
+transform.right, I predicted that turning certain degrees would use such property. At first, I implemented the following script:
+
+transform.right= new Vector3(1,1,0);
+
+Unity turns the sprite in anti-clockwise direction, so my sprite spun like "＼". 
