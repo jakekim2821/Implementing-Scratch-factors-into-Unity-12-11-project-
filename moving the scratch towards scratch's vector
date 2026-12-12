@@ -1,0 +1,22 @@
+In this Section, I am implementing the block, "move 10 steps"(I changed the value to 5, since Scratch gets off the screen if I order it to move 10m)
+first, I needed to find out two properties : 
+1. Where my sprite is
+2. which vector my sprite has.
+
+by research, I found out that in Unity it matches the following scripts:
+1. transform.position
+2. transform.right -> since I started out with 2D Unity, It has 2 componenets.
+
+So changing transform.position value can make my sprite move.
+
+ex) if I want to make my sprite go to (5,0), this would be the right code:
+
+void Start(){
+  transform.position=new Vector3(5,0,0);
+}
+
+if I want to make my sprite go 5 steps in direction of the vector my sprite has, then this would be the right code:
+
+void Start(){
+  transform.position+=transform.right*5;
+}
