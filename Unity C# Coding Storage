@@ -1,5 +1,5 @@
-12/11/26
-Today I figured out...
-1. Debug.Log(); -> print()
-2. Unity's C# has a code that can define two or three componenets of vector(following its dimention): Vector2 var=new(x,y) and Vector3 var=new(x,y,z)(z can be obmitted if
-z componenet = 0)
+1. Debug.Log(); -> print() message shows in the Console in Unity.
+2. Unity's C# has a code that can define two or three componenets of vector(following its dimention):
+Vector2 var=new(x,y) and Vector3 var=new(x,y,z)(z can be obmitted if z componenet = 0)
+3. I can define var globally inside the range of public class. ex) public int a=1; in Scratch1, can use
+it in Scratch2.
