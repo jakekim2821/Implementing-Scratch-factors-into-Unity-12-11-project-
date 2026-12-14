@@ -5,7 +5,7 @@ first, I needed to find out two properties :
 
 by research, I found out that in Unity it matches the following scripts:
 1. transform.position
-2. transform.right -> since I started out with 2D Unity, It has 2 componenets.
+2. transform.right -> since I started out with 2D Unity, It has 2 components.
 
 So changing transform.position value can make my sprite move.
 
