@@ -1,1 +1,8 @@
+In this Section, I am implementing the block, "point towards other 2D objects". 
+First, I needed to know the method of knowing other 2D object's position in the main scratch. I researched it, and found out that main scratch can stand a target globally by:
 
+public Transform (variation name); -> mostly, public Transform target;(I can assign target by putting the other 2D object into the target box in the inspector)
+
+then, target.position is my other 2D object's position.
+
+Making my 2D scratch point torwards other 2D objects will have the same method as "point towards mouse-pointer" since this phase, so I am not goint to deal with it in this section.
