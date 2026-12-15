@@ -1,0 +1,10 @@
+In this Section, I am implementing the block, "show&hide".
+Since this is not related to neither of my previous researches, I made my research.
+A code that shows the sprite is:
+
+GetComponent<SpriteRenderer>().enabled = true; 
+
+A code that hides the sprite is:
+
+GetComponent<SpriteRenderer>().enabled=false;
+
