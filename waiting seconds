@@ -3,21 +3,16 @@ In this Section, I am implementing the block, "waiting seconds".
 
 using System.Collections;
 
-2. I need to make a sprites tab, where I can put many costumes to switch. In order to do such, what
-I need to do is:
-
-public Sprite[] (varname); ex) public Sprite[] sprites;
-
-3. I need to make a range of where I want to use the delay. the range function is:
+2. I need to make a range of where I want to use the delay. the range function is:
 
 IEnumerator Start(){
 }
 
-4. how to delay:
+3. how to delay:
 
 yield return new WaitForSeconds(1f); // 1second
 
-here is the example of usage; switching costumes in interval of 0.5 sec:
+Here is the example of usage; switching costumes in interval of 0.5 sec:
 
 using UnityEngine;
 using System.Collections;
