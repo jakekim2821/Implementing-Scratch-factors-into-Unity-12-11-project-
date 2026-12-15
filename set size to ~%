@@ -1,0 +1,13 @@
+In this Section, I am implementing the block, "set size to  %".
+This has no any joints from the previous codes, so I will just have to do the internet.
+
+Property of setting the size of my scratch is:
+transform.localScale
+this Propety is also a Vector, mainly Vector3 I guess.
+
+So if I want to actualize the size of my scratch, then:
+transform.localScale=new Vector3(2f,2f,1f); Claude suggested me to put f beside the nums because of the calculation.
+
+or if I want to express size as a product, then:
+
+transform.localScale*=1.1f (110% extention)
