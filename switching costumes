@@ -1,1 +1,10 @@
 In this Section, I am implementing the block, "switching costumes".
+
+1. first, I need to make a section where I can put some costumes. Here's how to do so:
+
+public.Sprite[] (varname); ex) public.Sprite[] sprites;
+
+2. then, I would see the sprites section in the Inspector, where I could put some costumes.
+3. the code of "changing the costume" is:
+
+GetComponent<SpriteRenderer>().sprite = sprites[1];(switching to costume 1)
