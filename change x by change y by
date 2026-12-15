@@ -1,1 +1,16 @@
+in this Section, I am implementing the block, "change x by, change y by".
+Since I learned about Vector3 earlier, I think this job would not be that hard.
+I will just load the code below:
 
+using UnityEngine;
+
+public class NewMonoBehaviourScript : MonoBehaviour
+{
+    void Start()
+    {
+        Vector3 cl= new Vector3(0,0,0);
+        transform.position=cl;
+
+        transform.position=cl+new Vector3(3,0,0);
+    }
+}
