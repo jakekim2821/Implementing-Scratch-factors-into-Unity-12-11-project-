@@ -1,4 +1,4 @@
-In this Section, I am implementing the block, "Turn ~ degrees". Since I found out that the current vector of the sprite is:
+In this Section, I am implementing the block, "rotate ~ degrees". Since I found out that the current vector of the sprite is:
 transform.right, I predicted that turning certain degrees would use such property. At first, I implemented the following script:
 
 transform.right= new Vector3(1,1,0);
