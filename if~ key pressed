@@ -1,4 +1,20 @@
 In this Section, I am implementing the block, "if~ key pressed".
 
-According to the research, if space key pressed code is:
+According to the research, if space key pressed code is(past verson):
 if (Input.GetKey(KeyCode.Space)){}
+
+According to the research, if space key pressed code is(new version)"
+
+using UnityEngine;
+using UnityEngine.InputSystem;   
+
+public class Jump : MonoBehaviour
+{
+    void Update()
+    {
+        if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        {
+            
+        }
+    }
+}
