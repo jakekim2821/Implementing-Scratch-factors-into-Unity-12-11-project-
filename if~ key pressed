@@ -1,0 +1,4 @@
+In this Section, I am implementing the block, "if~ key pressed".
+
+According to the research, if space key pressed code is:
+if (Input.GetKey(KeyCode.Space)){}
